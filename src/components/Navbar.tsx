@@ -28,7 +28,7 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-background/95 backdrop-blur-md shadow-sm border-b border-border/40"
+          ? "bg-background/95 backdrop-blur-md shadow-sm border-b border-white/10"
           : "bg-transparent"
       }`}
     >
@@ -39,7 +39,7 @@ export default function Navbar() {
             <Sparkles className="w-5 h-5 text-primary-foreground" />
           </div>
           <div className="leading-tight">
-            <span className="text-sm font-black uppercase tracking-tight text-heading block">Pristine</span>
+            <span className="text-sm font-black uppercase tracking-tight text-white block">Pristine</span>
             <span className="text-xs font-semibold text-primary uppercase tracking-widest block">Office Care</span>
           </div>
         </a>
@@ -50,7 +50,7 @@ export default function Navbar() {
             <li key={l.label}>
               <a
                 href={l.href}
-                className="text-sm font-semibold text-foreground/70 hover:text-primary transition-colors duration-300 relative after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
+                className="text-sm font-semibold text-white/80 hover:text-white transition-colors duration-300 relative after:absolute after:left-0 after:-bottom-0.5 after:h-0.5 after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full"
               >
                 {l.label}
               </a>
@@ -60,7 +60,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <div className="hidden md:flex items-center gap-3">
-          <a href="tel:0234567891" className="flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors">
+          <a href="tel:0234567891" className="flex items-center gap-1.5 text-sm font-semibold text-white/80 hover:text-white transition-colors">
             <Phone className="w-4 h-4" />
             0234 567 891
           </a>
@@ -74,7 +74,7 @@ export default function Navbar() {
 
         {/* Hamburger */}
         <button
-          className="md:hidden p-2 rounded-xl border border-border/40 hover:bg-muted transition-colors"
+          className="md:hidden p-2 rounded-xl border border-white/20 text-white hover:text-primary transition-colors"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -90,7 +90,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-background/98 backdrop-blur-md border-b border-border/40 overflow-hidden"
+            className="md:hidden bg-background/98 backdrop-blur-md border-b border-white/10 overflow-hidden"
           >
             <div className="px-6 py-6 flex flex-col gap-4">
               {links.map((l) => (
@@ -98,13 +98,13 @@ export default function Navbar() {
                   key={l.label}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="text-base font-semibold text-foreground hover:text-primary transition-colors py-1"
+                  className="text-base font-semibold text-white/80 hover:text-white transition-colors py-1"
                 >
                   {l.label}
                 </a>
               ))}
-              <div className="pt-2 border-t border-border/40 flex flex-col gap-3">
-                <a href="tel:0234567891" className="flex items-center gap-2 text-sm font-semibold text-primary">
+              <div className="pt-2 border-t border-white/10 flex flex-col gap-3">
+                <a href="tel:0234567891" className="flex items-center gap-2 text-sm font-semibold text-white/80 hover:text-white transition-colors">
                   <Phone className="w-4 h-4" />
                   0234 567 891
                 </a>
